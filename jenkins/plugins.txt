@@ -1,0 +1,8 @@
+ansible
+workflow-aggregator
+git
+ssh-credentials
+plain-credentials
+credentials-binding
+ansicolor
+timestamper
